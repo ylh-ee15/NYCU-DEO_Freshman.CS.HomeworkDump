@@ -10,7 +10,7 @@ n=0
 i=0
 j=0
 '''
-#The old-fashoned way, without using count().
+The old-fashoned way, without using count().
 for i in st_num:
     if i==1:
         n+=1
@@ -21,7 +21,10 @@ print(st_num.index(1)) #Check the index of the first required number in list (re
 st_num.sort() #Sort the list from a lesser number to a larger number.
 print(st_num)
 '''
-#My initial choice: sorted().
+My initial choice: sorted().
 st_num=sorted(st_num) #sorted(): Outputs the sorted list ike sort(), but is temporary and doesn't change the original list. Basically, "st_num=sorted(st_num)" is the same as "st_num.sort()".
 print(st_num)
+    AAAND I FORGOT TO FIX THIS IN MY HOMEWORK.
+    -10 pts
+    Well done, me.
 '''
